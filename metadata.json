@@ -1,0 +1,5 @@
+{
+  "name": "TRPG Combat Calculator",
+  "description": "A web application to assist with TRPG combat scenarios. Users can set up ally and enemy profiles, manage combatants, and calculate turn-based actions and outcomes automatically.",
+  "requestFramePermissions": []
+}
